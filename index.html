@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Would Jesus Say?</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="celestial-glow" aria-hidden="true"></div>
+    <div class="ornament ornament-top" aria-hidden="true">
+      <svg viewBox="0 0 240 44" role="img">
+        <path d="M8 22h64m96 0h64" />
+        <circle cx="120" cy="22" r="11" />
+        <path d="M120 6v32M104 22h32M111 13l18 18M129 13l-18 18" />
+      </svg>
+    </div>
+
+    <h1>What Would Jesus Say?</h1>
+    <p class="subtitle">
+      Click the button for a random Bible verse or Christian quote of encouragement.
+    </p>
+
+    <div class="controls">
+      <label for="categoryFilter">Choose a category:</label>
+      <select id="categoryFilter" aria-label="Filter quotes by category">
+        <option value="All">All</option>
+        <option value="Inspiration">Inspiration</option>
+        <option value="Faith">Faith</option>
+        <option value="Hope">Hope</option>
+        <option value="Love">Love</option>
+        <option value="Wisdom">Wisdom</option>
+        <option value="User Added">User Added</option>
+      </select>
+    </div>
+
+    <div class="action-row">
+      <button id="generateQuote" class="main-action" type="button">
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2v20M7 7h10M8 11h8M9 15h6" />
+        </svg>
+        What Would Jesus Say?
+      </button>
+      <button
+        id="toggleChime"
+        class="chime-toggle is-on"
+        type="button"
+        aria-pressed="true"
+        aria-label="Turn chime off"
+        title="Chime is on"
+      >
+        <svg class="bell-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="bell-body" d="M12 4a4 4 0 0 0-4 4v2.8c0 .8-.3 1.6-.8 2.2L6 15h12l-1.2-2c-.5-.6-.8-1.4-.8-2.2V8a4 4 0 0 0-4-4Z" />
+          <path class="bell-clapper" d="M10.5 18a1.5 1.5 0 0 0 3 0" />
+          <path class="bell-ring bell-ring-left" d="M6.3 8.7c-.5.8-.8 1.7-.8 2.6" />
+          <path class="bell-ring bell-ring-right" d="M17.7 8.7c.5.8.8 1.7.8 2.6" />
+          <path class="bell-off" d="M5 5l14 14" />
+        </svg>
+      </button>
+    </div>
+
+    <section id="quoteCard" class="quote-card" aria-live="polite">
+      <svg class="quote-icon quote-icon-left" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3v18M6 9h12M8 13h8" />
+      </svg>
+      <p id="quoteDisplay">Choose a category and click the button.</p>
+      <svg class="quote-icon quote-icon-right" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3v18M6 9h12M8 13h8" />
+      </svg>
+    </section>
+
+    <div class="ornament ornament-bottom" aria-hidden="true">
+      <svg viewBox="0 0 240 44" role="img">
+        <path d="M8 22h64m96 0h64" />
+        <circle cx="120" cy="22" r="11" />
+        <path d="M120 6v32M104 22h32M111 13l18 18M129 13l-18 18" />
+      </svg>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
